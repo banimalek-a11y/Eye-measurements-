@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">OpenMeasure AI</string>
+    <string name="brand_subtitle">قياس هندسي محلي</string>
+    <string name="tab_capture">التقاط</string>
+    <string name="tab_measure">القياس</string>
+    <string name="tab_target">المعايرة</string>
+    <string name="tab_history">السجل</string>
+    <string name="privacy_note">الخصوصية: يعمل التطبيق دون إنترنت بالكامل ولا يرفع أي صور.</string>
+</resources>

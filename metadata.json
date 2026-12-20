@@ -1,0 +1,6 @@
+{
+  "name": "OpenMeasure AI",
+  "description": "Offline-first precision 2D metrology app using printable ArUco calibration sheets, OpenCV lens undistortion, sub-pixel edge snapping, and DXF CAD export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
